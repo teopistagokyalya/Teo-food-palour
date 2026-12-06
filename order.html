@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place an Order - TEO FOOD PARLOUR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>TEO FOOD PARLOUR</h2>
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+        <li><a href="menu.html">OUR MENU</a></li>
+        <li><a class="active" href="order.html">PLACE AN ORDER</a></li>
+         <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+</nav>
+
+<section class="order-section">
+    <h1>Place Your Order</h1>
+    <p>Fill in the form below to order your favourite meal.</p>
+
+    <div class="order-container">
+        <form id="orderForm">
+
+            <label for="customerName">Customer Name</label>
+            <input type="text" id="customerName" required>
+
+            <label for="phoneNumber">Phone Number</label>
+            <input type="tel" id="phoneNumber" required>
+
+            <label for="foodItem">Select Food</label>
+            <select id="foodItem" required>
+                <option value="">Choose your food</option>
+                <option value="25000">Traditional Lusaniya</option>
+                <option value="20000">Chicken and Meat</option>
+                <option value="12000">Beef Burger</option>
+                <option value="18000">Cheese Pizza</option>
+                <option value="15000">Chips and Chicken</option>
+                <option value="2000">Fresh Fruit Juice</option>
+            </select>
+
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" min="1" value="1" required>
+
+            <label for="totalAmount">Total Amount</label>
+            <input type="text" id="totalAmount" value="UGX 0" readonly>
+
+            <label for="paymentMethod">Payment Method</label>
+            <select id="paymentMethod" required>
+                <option value="">Choose payment method</option>
+                <option value="Cash">Cash</option>
+                <option value="MTN Mobile Money">MTN Mobile Money</option>
+                <option value="Airtel Money">Airtel Money</option>
+            </select>
+
+            <label for="delivery">Collection Method</label>
+            <select id="delivery" required>
+                <option value="">Choose collection method</option>
+                <option value="Restaurant Pickup">Restaurant Pickup</option>
+                <option value="Home Delivery">Home Delivery</option>
+            </select>
+
+            <button type="submit" class="order-button">
+                PLACE MY ORDER
+            </button>
+
+        </form>
+
+        <div id="orderConfirmation"></div>
+    </div>
+</section>
+
+<footer class="restaurant-footer">
+    <p>TEO FOOD PARLOUR | Kayabwe</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
